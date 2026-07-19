@@ -1,5 +1,12 @@
 [
     {
+        "Title": "101 Dalmatians",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Disney"
+    },
+    {
         "Title": "21",
         "Disc": "DVD",
         "Type": "Movie",
@@ -180,6 +187,13 @@
         "Type": "Movie",
         "Category": "",
         "Producer": "20th Century Fox"
+    },
+    {
+        "Title": "Avengers Age of Ultron",
+        "Disc": "Blu-Ray",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Marvel Studios"
     },
     {
         "Title": "Avengers Infinity War",
@@ -1855,6 +1869,27 @@
         "Producer": ""
     },
     {
+        "Title": "Sex and the City season one",
+        "Disc": "DVD",
+        "Type": "TV Season",
+        "Category": "",
+        "Producer": "HBO"
+    },
+    {
+        "Title": "Sex and the City season two",
+        "Disc": "DVD",
+        "Type": "TV Season",
+        "Category": "",
+        "Producer": "HBO"
+    },
+    {
+        "Title": "Sex and the City season five",
+        "Disc": "DVD",
+        "Type": "TV Season",
+        "Category": "",
+        "Producer": "HBO"
+    },
+    {
         "Title": "Sex and the City season six part one",
         "Disc": "DVD",
         "Type": "TV Season",
@@ -2541,6 +2576,13 @@
         "Producer": ""
     },
     {
+        "Title": "The Music Man",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Warner Brothers"
+    },
+    {
         "Title": "The Nanny the complete series",
         "Disc": "DVD",
         "Type": "TV Season",
@@ -2731,6 +2773,13 @@
     },
     {
         "Title": "The Time Travelers Wife",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": ""
+    },
+    {
+        "Title": "The Village",
         "Disc": "DVD",
         "Type": "Movie",
         "Category": "",
