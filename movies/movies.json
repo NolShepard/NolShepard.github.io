@@ -1,7 +1,7 @@
 [
     {
         "Title": "101 Dalmatians",
-        "Disc": "DVD",
+        "Disc": "Blu-Ray",
         "Type": "Movie",
         "Category": "",
         "Producer": "Disney"
@@ -47,6 +47,13 @@
         "Type": "Movie",
         "Category": "",
         "Producer": "Warner Brothers"
+    },
+    {
+        "Title": "A Goofy Movie",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Disney"
     },
     {
         "Title": "Adams Family",
@@ -294,11 +301,25 @@
         "Producer": "20th Century Fox"
     },
     {
+        "Title": "Bedknobs and Broomsticks",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Disney"
+    },
+    {
         "Title": "Beetlejuice",
         "Disc": "DVD",
         "Type": "Movie",
         "Category": "",
         "Producer": "Warner Brothers"
+    },
+    {
+        "Title": "Ben-hur",
+        "Disc": "Blu-Ray",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Mgm"
     },
     {
         "Title": "Bewitched",
@@ -392,6 +413,20 @@
         "Producer": "Universal"
     },
     {
+        "Title": "Brother Bear",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Disney"
+    },
+    {
+        "Title": "Brother Bear 2",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Disney"
+    },
+    {
         "Title": "Buffy The Vampire Slayer",
         "Disc": "DVD",
         "Type": "Movie",
@@ -446,6 +481,13 @@
         "Type": "Movie",
         "Category": "",
         "Producer": ""
+    },
+    {
+        "Title": "Chitty Chitty Bang Bang",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Mgm"
     },
     {
         "Title": "Christmas Vacation",
@@ -740,6 +782,13 @@
         "Type": "Movie",
         "Category": "",
         "Producer": ""
+    },
+    {
+        "Title": "Fools Rush In",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Columbia Pictures"
     },
     {
         "Title": "Frozen",
@@ -1309,6 +1358,20 @@
         "Producer": "Disney"
     },
     {
+        "Title": "Lady and the Tramp II",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Disney"
+    },
+    {
+        "Title": "Lights Out",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Warner Brothers"
+    },
+    {
         "Title": "Limitless",
         "Disc": "DVD",
         "Type": "Movie",
@@ -1664,6 +1727,13 @@
         "Type": "Movie",
         "Category": "",
         "Producer": "Columbia pictures"
+    },
+    {
+        "Title": "Patch Adams",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Universal"
     },
     {
         "Title": "Peter pan",
@@ -2065,6 +2135,13 @@
         "Producer": "20th Century Fox"
     },
     {
+        "Title": "Stigmata",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Mgm"
+    },
+    {
         "Title": "Sugar and Spice",
         "Disc": "DVD",
         "Type": "Movie",
@@ -2128,7 +2205,14 @@
         "Producer": "Columbia"
     },
     {
-        "Title": "The Bachelow",
+        "Title": "The Aristocats",
+        "Disc": "DVD",
+        "Type": "Movie",
+        "Category": "",
+        "Producer": "Disney"
+    },
+    {
+        "Title": "The Bachelor",
         "Disc": "DVD",
         "Type": "Movie",
         "Category": "",
@@ -2980,6 +3064,13 @@
         "Type": "Movie",
         "Category": "",
         "Producer": "Warner Brothers"
+    },
+    {
+        "Title": "Yellowjackets season one",
+        "Disc": "DVD",
+        "Type": "TV Season",
+        "Category": "",
+        "Producer": "Showtime"
     },
     {
         "Title": "Yogi Bear",
