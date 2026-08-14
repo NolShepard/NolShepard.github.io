@@ -29,6 +29,7 @@ INSTALLED_APPS = [
     "home",
     "portfolio",
     "search",
+    "library",
     "wagtail.contrib.forms",
     "wagtail.contrib.redirects",
     "wagtail.contrib.settings",
