@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies</title>
+</head>
+
+<body>
+    <h3>Movies</h3>
+    {{ all_movies_list|json_script:"movies-data" }}
+    <div id="loading">Loading...</div>
+    <input id="searchbar" onkeyup="search_movies()" type="text" name="search" placeholder="Search movies..">
+    <table id="movies"> </table>
+    <script src="{% static 'js/movie.js' %}"></script>
+</body>
+
+</html>

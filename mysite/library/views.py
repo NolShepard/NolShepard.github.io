@@ -4,12 +4,16 @@ from .models import Movie
 
 
 class IndexView(generic.ListView):
-    template_name = "library/index.html"
+    template_name = "library/movies.html"
     context_object_name = "all_movies_list"
 
     def get_queryset(self):
-        """
-        Return the last five published questions (not including those set to be
-        published in the future).
-        """
-        return Movie.objects.all()
+        return list(
+            Movie.objects.values(
+                "title",
+                "movie_type__movie_type",
+                "movie_format__movie_format",
+                "movie_category__movie_category",
+                "production_company__movie_producer",
+            )
+        )
