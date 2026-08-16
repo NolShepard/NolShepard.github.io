@@ -10,12 +10,19 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/6.0/ref/settings/
 """
 
+import os
+import sys
+
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 from pathlib import Path
+
+from django.utils.csp import CSP
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 BASE_DIR = PROJECT_DIR.parent
 
+
+TESTING = "test" in sys.argv or "PYTEST_VERSION" in os.environ
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/
@@ -27,8 +34,8 @@ INSTALLED_APPS = [
     "base",
     "blog",
     "home",
-    "portfolio",
-    "search",
+    # "portfolio",
+    # "search",
     "library",
     "wagtail.contrib.forms",
     "wagtail.contrib.redirects",
@@ -51,6 +58,7 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    "django.contrib.postgres",
 ]
 
 MIDDLEWARE = [
@@ -61,6 +69,7 @@ MIDDLEWARE = [
     "django.contrib.auth.middleware.AuthenticationMiddleware",
     "django.contrib.messages.middleware.MessageMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
+    "django.middleware.csp.ContentSecurityPolicyMiddleware",
     "wagtail.contrib.redirects.middleware.RedirectMiddleware",
 ]
 
@@ -91,12 +100,24 @@ WSGI_APPLICATION = "mysite.wsgi.application"
 # Database
 # https://docs.djangoproject.com/en/6.0/ref/settings/#databases
 
-DATABASES = {
-    "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / "db.sqlite3",
+if TESTING:
+    DATABASES = {
+        "default": {
+            "ENGINE": "django.db.backends.sqlite3",
+            "NAME": ":memory:",
+        }
     }
-}
+else:
+    DATABASES = {
+        "default": {
+            "ENGINE": "django.db.backends.postgresql",
+            "OPTIONS": {
+                "service": "ns_service",
+                "user": os.environ["NS_PSQL_USER"],
+                "password": os.environ["NS_PSQL_PWD"],
+            },
+        }
+    }
 
 
 # Password validation
@@ -117,13 +138,18 @@ AUTH_PASSWORD_VALIDATORS = [
     },
 ]
 
+# To enforce a CSP policy: https://docs.djangoproject.com/en/6.1/ref/csp/#csp-settings
+SECURE_CSP = {
+    "default-src": [CSP.SELF],
+    # Add more directives to be enforced.
+}
 
 # Internationalization
 # https://docs.djangoproject.com/en/6.0/topics/i18n/
 
 LANGUAGE_CODE = "en-us"
 
-TIME_ZONE = "UTC"
+TIME_ZONE = "America/Chicago"
 
 USE_I18N = True
 
