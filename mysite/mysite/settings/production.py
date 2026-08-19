@@ -6,7 +6,7 @@ DEBUG = False
 
 SECRET_KEY = os.environ["NS_SECRET_KEY"]
 
-ALLOWED_HOSTS = [".nolandshepard.com"]
+ALLOWED_HOSTS = ["nolandshepard.com", "www.nolandshepard.com"]
 
 CSRF_COOKIE_SECURE = True
 

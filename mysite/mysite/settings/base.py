@@ -111,12 +111,12 @@ else:
     DATABASES = {
         "default": {
             "ENGINE": "django.db.backends.postgresql",
-            "OPTIONS": {
-                "service": "ns_service",
-                "user": os.environ["NS_PSQL_USER"],
-                "password": os.environ["NS_PSQL_PWD"],
-            },
-        }
+            "NAME": os.environ["NS_DB_NAME"],
+            "USER": os.environ["NS_PSQL_USER"],
+            "PASSWORD": os.environ["NS_PSQL_PWD"],
+	    "HOST": os.environ["NS_DB_HOST"],
+	    "PORT": os.environ["NS_DB_PORT"],
+            }
     }
 
 
