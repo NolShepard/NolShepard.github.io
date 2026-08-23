@@ -12,8 +12,16 @@
     <h3>Movies</h3>
     {{ all_movies_list|json_script:"movies-data" }}
     <div id="loading">Loading...</div>
-    <input id="searchbar" onkeyup="search_movies()" type="text" name="search" placeholder="Search movies..">
-    <table id="movies"> </table>
+    <input id="searchbar" type="text" name="search" placeholder="Search movies.."/>
+    <table id="movies"> 
+        <thead>
+            <td id="movies_title" >Title</td>
+            <td id="movies_disc" >Disc</td>
+            <td id="movies_type" >Type</td>
+            <td >Category</td>
+            <td >Producer</td>
+        </thead>
+    </table>
     <script src="{% static 'js/movie.js' %}"></script>
 </body>
 
