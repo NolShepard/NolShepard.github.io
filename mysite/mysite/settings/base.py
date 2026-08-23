@@ -114,9 +114,9 @@ else:
             "NAME": os.environ["NS_DB_NAME"],
             "USER": os.environ["NS_PSQL_USER"],
             "PASSWORD": os.environ["NS_PSQL_PWD"],
-	    "HOST": os.environ["NS_DB_HOST"],
-	    "PORT": os.environ["NS_DB_PORT"],
-            }
+            "HOST": os.environ["NS_DB_HOST"],
+            "PORT": os.environ["NS_DB_PORT"],
+        }
     }
 
 
