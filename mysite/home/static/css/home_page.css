@@ -13,6 +13,36 @@ html {
 body {
   background-color: black;
   font-family: "Open Sans", sans-serif;
+
+  header nav {
+    font-family: "Century Gothic", CenturyGothic, AppleGothic, sans-serif;
+    -webkit-background-clip: text;
+          background-clip: text;
+    background-image: linear-gradient(to right, orange, lightsalmon, rgba(160, 25, 0, 0.9));
+    color: transparent;
+    font-size: 2rem;
+  }
+
+  a.header-main {
+    -webkit-background-clip: text;
+          background-clip: text;
+    background-image: linear-gradient(to right, orange, lightsalmon, rgba(160, 25, 0, 0.9));
+    color: transparent;
+  }
+
+  a.header-main:hover {
+    background-image: linear-gradient(to left, orange, lightsalmon, rgba(160, 25, 0, 0.9));
+  }
+  a.skip-link {
+    display: none;
+  }
+
+  hr.header-bar {
+    margin-top: 0.75rem;
+    border: none;
+    height: 0.15rem;
+    background-image: linear-gradient(to right, orange, lightsalmon, rgba(160, 25, 0, 0.9));
+  }
 }
 body main {
   margin: 2rem auto;

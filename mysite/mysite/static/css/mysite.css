@@ -29,6 +29,10 @@ footer {
 
 header {
     border-bottom: 2px dotted;
+    nav {
+        display: flex;
+        gap: 2rem;
+    }
 }
 
 .template-homepage main {
